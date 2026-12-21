@@ -15,7 +15,7 @@ The address has $`n`$ qubits and the target is one qubit. Binary strings label t
 * **Batch.** Implement $`O_f^{\otimes K}`$ on all $`K`$ pairs. They may repeat addresses or share arbitrary entanglement with each other and an external reference. The compiler knows the table but never learns the addresses. The term “batch” refers to input availability. It places no bound on circuit depth.
 * **Stream.** Each fresh pair arrives after the preceding answer has left. An answer must be usable immediately on its designated output wires. The device can retain arbitrary private quantum memory across stages. No future address is available early, even in encoded form.
 
-An exact stream must work on every input. The dense converse needs only the following weaker test. After any fixed classical prefix, give the next stage a uniformly random independent basis address and a zero target. The error probability of the answer bit, averaged over that address, must be at most a fixed $`\delta\lt 1/2`$. An exact coherent stream passes this test.
+An exact stream must work on every input. The dense converse needs only the following weaker test. Give the next stage a uniformly random independent basis address and a zero target. The error probability of the answer bit, averaged over that address and independent uniform earlier addresses, must be at most a fixed $`\delta\lt 1/2`$. An exact coherent stream passes this test.
 
 ## Resources
 

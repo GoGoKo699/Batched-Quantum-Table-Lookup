@@ -1,0 +1,23 @@
+# Batched quantum table lookup
+
+> The same Boolean table serves many quantum addresses. Availability of the addresses determines which arithmetic can be shared.
+
+## Start with the question
+- [Overview](README.md) compares T and elementary gate counts.
+- [Example and proof map](science/README.md) works a four-entry table.
+- [Model](science/model.md) defines the interfaces and quantifiers.
+
+## Follow a theorem
+- [Shared remainder](science/batch.md) gives the exact dense and support-list constructions.
+- [Arithmetic](science/arithmetic.md) proves the field, transform, monic division and gate budgets.
+- [Workspace](science/workspace.md) treats invertible updates and a lower bound for simultaneous inputs.
+- [Unitary streaming](science/streaming.md) proves the advice compression, bit-error converse and matching circuits.
+- [Sparse streams](science/sparse-streaming.md) requires exact answers even off the support.
+- [Feedback](science/feedback.md) counts binary Pauli outcomes. Its address-reading shortcut destroys coherence.
+
+## Study and check
+- [Book bridge](learning/README.md) and [milestones](learning/milestones.md) connect classical polynomial algorithms to the circuit and information arguments.
+- [Comparisons](references/README.md) and [bibliography](references/sources.bib) distinguish single calls, sorting and measured protocols.
+- [Reproduction](verification/README.md) gives commands, expected counts and limits of finite checks.
+
+Keep the simultaneous upper bound distinct from the tight unitary streaming cost. Batch optimality remains open. No gate count here is a hardware runtime estimate.
